@@ -1,0 +1,13 @@
+{
+  "name": "booklet-orders-desktop",
+  "private": true,
+  "version": "3.3.0",
+  "description": "Talabat Al-Malazem - desktop (Tauri)",
+  "scripts": {
+    "tauri": "tauri",
+    "build:windows": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
